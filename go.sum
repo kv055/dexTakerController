@@ -27,10 +27,10 @@ github.com/apapsch/go-jsonmerge/v2 v2.0.0 h1:axGnT1gRIfimI7gJifB699GoE/oq+F2MU7D
 github.com/apapsch/go-jsonmerge/v2 v2.0.0/go.mod h1:lvDnEdqiQrp0O42VQGgmlKpxL1AP2+08jFMw88y4klk=
 github.com/beorn7/perks v1.0.1 h1:VlbKKnNfV8bJzeqoa4cOKqO6bYr3WgKZxO8Z16+hsOM=
 github.com/beorn7/perks v1.0.1/go.mod h1:G2ZrVWU2WbWT9wwq4/hrbKbnv/1ERSJQ0ibhJ6rlkpw=
-github.com/binance/binance-connector-go/clients/derivativestradingusdsfutures v1.24.1 h1:uPt6npHoKehN/X2b2FiRNc2L5Od/8XZFoqbZZniJWz0=
-github.com/binance/binance-connector-go/clients/derivativestradingusdsfutures v1.24.1/go.mod h1:tuZcmoAyxDzm+IDki+rwWlTkuGRaHYHeSIG1WdmOb4Y=
-github.com/binance/binance-connector-go/clients/spot v1.20.0 h1:nZ/lJP5Q2hH86vw1NuvwsjnzzV+N+hmYJqHqkOunoPk=
-github.com/binance/binance-connector-go/clients/spot v1.20.0/go.mod h1:OW0X1bgWobXsPMXjk7Vj2dy+CVrQgtTRJpI+UGTcHQE=
+github.com/binance/binance-connector-go/clients/derivativestradingusdsfutures v1.24.2 h1:GVx+0qXOcywF+tBmIWAenG1CVNaFAoUkXsea9OWK91Y=
+github.com/binance/binance-connector-go/clients/derivativestradingusdsfutures v1.24.2/go.mod h1:tuZcmoAyxDzm+IDki+rwWlTkuGRaHYHeSIG1WdmOb4Y=
+github.com/binance/binance-connector-go/clients/spot v1.21.0 h1:NMIT1lGSL/NK5Hgz5L8m5kbqVNIWVC30pjBa+07cKbc=
+github.com/binance/binance-connector-go/clients/spot v1.21.0/go.mod h1:OW0X1bgWobXsPMXjk7Vj2dy+CVrQgtTRJpI+UGTcHQE=
 github.com/binance/binance-connector-go/clients/wallet v1.19.0 h1:59LhRC4CQn6UfEBsSWOwOxkXGMxZBQnyMW+MF6TV68s=
 github.com/binance/binance-connector-go/clients/wallet v1.19.0/go.mod h1:SqabvoWc2E8ocphiSSSlFHgz2EfNEvywOe2HMNHf/Xo=
 github.com/binance/binance-connector-go/common/v2 v2.11.0 h1:UJv3YFqKxZGCiR74aHCs0MPl5X8aB4aiA8ymsZQHN0E=

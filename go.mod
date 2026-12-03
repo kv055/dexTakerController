@@ -6,8 +6,8 @@ require (
 	commons v0.0.0
 	github.com/BoltzExchange/boltz-client/v2 v2.12.5
 	github.com/ProtonMail/go-crypto v1.5.2
-	github.com/binance/binance-connector-go/clients/derivativestradingusdsfutures v1.24.1
-	github.com/binance/binance-connector-go/clients/spot v1.20.0
+	github.com/binance/binance-connector-go/clients/derivativestradingusdsfutures v1.24.2
+	github.com/binance/binance-connector-go/clients/spot v1.21.0
 	github.com/binance/binance-connector-go/clients/wallet v1.19.0
 	github.com/btcsuite/btcd v0.24.3-0.20250318170759-4f4ea81776d6
 	github.com/btcsuite/btcd/btcec/v2 v2.3.4
